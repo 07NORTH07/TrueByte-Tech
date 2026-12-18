@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueByte Tech: програмне забезпечення на замовлення</title>
+  <meta name="description" content="TrueByte Tech: розробка вебсайтів, вебзастосунків, баз даних, REST API та кабінетів адміністратора на замовлення. Навчальний проєкт виробничої практики.">
+  <meta name="theme-color" content="#1b2a8f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a8f'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23ffb627'%3E01%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top">TrueByte Tech</a>
+    <nav aria-label="Основна навігація">
+      <a href="#builder">Зібрати проєкт</a>
+      <a href="#process">Як працюємо</a>
+      <a href="#about">Про компанію</a>
+      <a href="#architecture">Архітектура</a>
+      <a href="#scenarios">Сценарії</a>
+      <a href="#team">Команда</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <h1 class="reveal">Складіть свій проєкт, як байт</h1>
+      <p class="reveal">Розробляємо програмне забезпечення на замовлення. Увімкніть потрібні модулі та надішліть заявку.</p>
+      <a class="cta reveal" href="#builder">Зібрати проєкт</a>
+      <dl class="facts reveal">
+        <div><dt>2025</dt><dd>рік заснування</dd></div>
+        <div><dt>8</dt><dd>модулів у конструкторі</dd></div>
+        <div><dt>5</dt><dd>етапів від вимог до запуску</dd></div>
+      </dl>
+    </section>
+
+    <section id="builder" class="builder">
+      <div class="reveal">
+        <h2>Вісім бітів вашого проєкту</h2>
+        <div id="bits" class="bits"></div>
+        <output id="byte" class="byte">00000000</output>
+        <p id="summary">Поки що не обрано жодного модуля.</p>
+      </div>
+      <form id="form" class="reveal">
+        <label>Ваше ім’я<input name="name" required minlength="2" maxlength="80"></label>
+        <label>Email<input name="email" type="email" required maxlength="120"></label>
+        <label>Що потрібно зробити<textarea name="message" rows="5" required minlength="10" maxlength="1000"></textarea></label>
+        <button>Надіслати заявку</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+
+    <section id="process">
+      <h2 class="reveal">Як працюємо</h2>
+      <ol class="steps stagger">
+        <li class="reveal"><b>Вимоги</b>Обговорюємо задачу та описуємо функції.</li>
+        <li class="reveal"><b>Проєктування</b>Готуємо архітектуру, базу даних і макети.</li>
+        <li class="reveal"><b>Розробка</b>Пишемо код і ведемо історію змін у Git.</li>
+        <li class="reveal"><b>Тестування</b>Перевіряємо роботу та виправляємо помилки.</li>
+        <li class="reveal"><b>Запуск</b>Публікуємо продукт і передаємо документацію.</li>
+      </ol>
+    </section>
+
+    <section id="about">
+      <h2 class="reveal">Про компанію</h2>
+      <p class="reveal">TRUEBYTE TECH S.R.L. заснована у 2025 році. Основний вид діяльності: розробка програмного забезпечення на замовлення.</p>
+      <dl class="about-list stagger">
+        <div class="reveal"><dt>Профіль</dt><dd>Вебсайти, вебзастосунки, бази даних, REST API, кабінети адміністратора, інтеграції, тестування та підтримка</dd></div>
+        <div class="reveal"><dt>Рік заснування</dt><dd>2025</dd></div>
+        <div class="reveal"><dt>Адреса</dt><dd>Calea Moșilor 88, sector 3, București</dd></div>
+      </dl>
+    </section>
+
+    <section id="architecture" class="alt">
+      <div class="split">
+        <div>
+          <h2 class="reveal">Архітектура та база даних</h2>
+          <p class="lead reveal">Кожне замовлене рішення будуємо за зрозумілою схемою з трьох шарів. Так його легко перевіряти, підтримувати та розвивати.</p>
+          <ol class="flow stagger">
+            <li class="card reveal"><span class="num">1</span><div><h3>Інтерфейс клієнта</h3><p>Сторінка або застосунок, де користувач заповнює форму чи працює з даними.</p></div></li>
+            <li class="card reveal"><span class="num">2</span><div><h3>Серверний шар / API <code>server.js</code></h3><p>Приймає запити, перевіряє вхідні дані та передає їх далі.</p></div></li>
+            <li class="card reveal"><span class="num">3</span><div><h3>Реляційна база даних <code>schema.sql</code></h3><p>Зберігає записи в таблицях зі зв’язками, підібраними під конкретну задачу.</p></div></li>
+          </ol>
+          <ul class="checks reveal">
+            <li>Структура таблиць і зв’язків відповідає задачі замовника.</li>
+            <li>Валідація вхідних даних під час надсилання заявки.</li>
+            <li>Чітке розділення відповідальності між шарами.</li>
+            <li>Готовність до розширення без переписування ядра.</li>
+          </ul>
+        </div>
+        <figure class="media reveal">
+          <img src="img/section-architecture.jpg" width="1344" height="756" loading="lazy" decoding="async"
+               alt="Схема роботи рішення: клієнтський застосунок, REST API із сервером і база даних SQL"
+               onerror="this.closest('.media').classList.add('is-missing')">
+        </figure>
+      </div>
+    </section>
+
+    <section id="scenarios">
+      <div class="split rev">
+        <div>
+          <h2 class="reveal">Сценарії реалізації та модулі</h2>
+          <p class="lead reveal">Модулі конструктора можна комбінувати. Ось три типові сценарії.</p>
+          <div class="cards stagger">
+            <article class="card reveal">
+              <span class="kicker">Сценарій 1</span>
+              <h3>Веб-сервіс + База даних + REST API</h3>
+              <p>Збір заявок і даних із форми чи інтерфейсу, запис у реляційну базу даних та обмін даними через API.</p>
+              <ul class="tags"><li>Вебзастосунок</li><li>База даних</li><li>REST API</li></ul>
+            </article>
+            <article class="card reveal">
+              <span class="kicker">Сценарій 2</span>
+              <h3>Кабінет адміністратора + База даних</h3>
+              <p>Керування записами, статусами та ролями без ручних правок безпосередньо в таблицях.</p>
+              <ul class="tags"><li>Кабінет адміністратора</li><li>База даних</li></ul>
+            </article>
+            <article class="card reveal">
+              <span class="kicker">Сценарій 3</span>
+              <h3>Тестування + Підтримка + Розвиток</h3>
+              <p>Перевірка сценаріїв перед Release, фіксація помилок і додавання нових модулів у міру росту задачі.</p>
+              <ul class="tags"><li>Тестування</li><li>Підтримка</li></ul>
+            </article>
+          </div>
+        </div>
+        <figure class="media reveal">
+          <img src="img/section-scenarios.jpg" width="1344" height="756" loading="lazy" decoding="async"
+               alt="Три сполучені блоки: веб і API-рішення, адміністрування та база даних, повний цикл підтримки"
+               onerror="this.closest('.media').classList.add('is-missing')">
+        </figure>
+      </div>
+    </section>
+
+    <section id="team" class="alt">
+      <div class="split">
+        <div>
+          <h2 class="reveal">Команда та інженерні ролі</h2>
+          <p class="lead reveal">Вигадані профілі для навчальної вітрини практики. Це не реальні співробітники.</p>
+          <div class="cards stagger">
+            <article class="card person reveal">
+              <span class="avatar" aria-hidden="true">АК</span>
+              <div><h3>Андрій Коваленко</h3><span class="role">Backend &amp; Database Architect</span>
+              <p>Проєктує схему даних, SQL-запити, серверну логіку та API.</p></div>
+            </article>
+            <article class="card person reveal">
+              <span class="avatar" aria-hidden="true">МС</span>
+              <div><h3>Марія Савченко</h3><span class="role">Frontend &amp; UI Engineer</span>
+              <p>Верстає інтерфейси, створює інтерактивні елементи, стани форм і адаптивність під робочі екрани.</p></div>
+            </article>
+            <article class="card person reveal">
+              <span class="avatar" aria-hidden="true">ОТ</span>
+              <div><h3>Олег Ткачук</h3><span class="role">QA &amp; Release Specialist</span>
+              <p>Перевіряє користувацькі сценарії, відловлює граничні випадки та готує збірки до запуску.</p></div>
+            </article>
+          </div>
+        </div>
+        <figure class="media reveal">
+          <img src="img/section-team.jpg" width="1344" height="756" loading="lazy" decoding="async"
+               alt="Троє розробників обговорюють код і схему бази даних за робочим столом"
+               onerror="this.closest('.media').classList.add('is-missing')">
+          <figcaption>Ілюстративне зображення</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <b>TRUEBYTE TECH S.R.L.</b> · Calea Moșilor 88, sector 3, București<br>
+    Навчальний проєкт виробничої практики. Це не офіційний сайт компанії.
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
